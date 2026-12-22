@@ -1,2 +1,5 @@
-# lissetnoriega.github.io
-Personal scientific portfolio of Lisset Noriega — computational chemistry, astrochemistry and molecular spectroscopy.
+# Lisset Noriega — Scientific portfolio
+
+Static website for GitHub Pages. Edit `index.html` and `style.css` to update the portfolio.
+
+Publication graphics are credited in the website and remain subject to their respective rights.

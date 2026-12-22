@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+<defs>
+<radialGradient id="field"><stop offset="0" stop-color="#335b67"/><stop offset=".58" stop-color="#1b374a"/><stop offset="1" stop-color="#102035"/></radialGradient>
+<radialGradient id="a" cx=".28" cy=".25"><stop stop-color="#deeee6"/><stop offset=".55" stop-color="#83bdaf"/><stop offset="1" stop-color="#2a6270"/></radialGradient>
+<radialGradient id="b" cx=".28" cy=".25"><stop stop-color="#f8d7b6"/><stop offset=".5" stop-color="#c88a67"/><stop offset="1" stop-color="#714552"/></radialGradient>
+</defs>
+<rect width="640" height="640" fill="url(#field)"/>
+<g fill="none" stroke="#aad0cb" opacity=".19"><circle cx="320" cy="320" r="205"/><circle cx="320" cy="320" r="250" stroke-dasharray="3 8"/><circle cx="320" cy="320" r="298" stroke-dasharray="3 10"/><path d="M25 320h590M320 25v590" stroke-dasharray="4 10"/></g>
+<g fill="none" stroke="#6da4ad" stroke-width="2" opacity=".7">
+<path d="M24 152l66-42 66 40v77l-66 37-66-38zM90 110V64M156 150l67-42M90 264v54M24 226l-37 25"/>
+<path d="M454 113l50-28 50 30v58l-50 30-50-30zM554 115l45-37M554 173l54 30M504 203v53M454 113l-43-25"/>
+<path d="M451 346l76-45 75 43v87l-75 43-76-43zM527 301v-50M602 344l38-25M527 474v66"/>
+</g>
+<g stroke="#c6e4db" stroke-width="1.1" opacity=".87">
+<circle cx="90" cy="64" r="13" fill="url(#b)"/><circle cx="90" cy="110" r="14" fill="url(#a)"/><circle cx="24" cy="152" r="13" fill="url(#a)"/><circle cx="156" cy="150" r="19" fill="url(#b)"/><circle cx="223" cy="108" r="10" fill="url(#a)"/><circle cx="90" cy="264" r="17" fill="url(#a)"/><circle cx="90" cy="318" r="12" fill="url(#b)"/>
+<circle cx="454" cy="113" r="12" fill="url(#a)"/><circle cx="504" cy="85" r="17" fill="url(#a)"/><circle cx="554" cy="115" r="21" fill="url(#b)"/><circle cx="599" cy="78" r="10" fill="url(#a)"/><circle cx="608" cy="203" r="15" fill="url(#b)"/><circle cx="504" cy="203" r="15" fill="url(#a)"/>
+<circle cx="527" cy="251" r="13" fill="url(#b)"/><circle cx="527" cy="301" r="18" fill="url(#a)"/><circle cx="602" cy="344" r="17" fill="url(#a)"/><circle cx="602" cy="431" r="14" fill="url(#b)"/><circle cx="527" cy="474" r="22" fill="url(#a)"/><circle cx="527" cy="540" r="12" fill="url(#b)"/>
+</g>
+<g stroke="#abd3c6" stroke-width="1.5" opacity=".65"><path d="M30 541h160" stroke="#769aa7"/><path d="M39 541v-14M55 541v-36M72 541v-20M86 541v-78M102 541v-45M124 541v-12M140 541v-56M155 541v-23M177 541v-64"/></g>
+<g font-family="system-ui,sans-serif" letter-spacing="2" font-size="12" fill="#adc8cb" opacity=".85"><text x="29" y="34">MOLECULAR SPACE</text></g>
+</svg>
